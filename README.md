@@ -4,7 +4,7 @@ A sparkly, no-reading-needed web game for little kids (made for a 4-year-old).
 
 A man is walking home through a sunny, snowy day. When he gets to his house he builds a **snowman**, and as soon as the snowman is finished… **Santa Claus** swoops in! Ho ho ho!
 
-**Play it:** (live link coming right up)
+**Play it:** https://going-home-lake.vercel.app
 
 ## How to play
 
