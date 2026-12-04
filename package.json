@@ -1,0 +1,25 @@
+{
+  "name": "going-home",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A joyful kids' canvas game: a man walks home through the snow, builds a snowman, and Santa arrives!",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "playwright": "^1.56.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
